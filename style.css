@@ -1,0 +1,82 @@
+body{
+    font-size: 16px;
+    font-family: "Manrope", sans-serif;
+    background-color:hsl(218, 23%, 16%);
+    padding: 1.25rem;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+*, *::before, *::after{
+    box-sizing: border-box;
+}
+
+.container{
+    background-color:hsl(217, 19%, 24%);
+    padding: 2.5rem 2.5rem 3.5rem;
+    width: min(100%, 33.75rem);
+    box-sizing: border-box;
+    border-radius: 0.75rem;
+    text-align: center;
+}
+
+h1{
+    margin: 0;
+    color: hsl(150, 100%, 66%);
+    font-size: 0.75rem;
+    letter-spacing: 0.25rem;
+    text-transform: uppercase;
+}
+
+p{
+    margin: 1.5rem 0 0;
+    color: hsl(193, 38%, 86%);
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+picture{
+    display: block;
+    margin-top: 2rem;
+}
+
+.dice{
+    border: 0;
+    width: 4rem;
+    height: 4rem;
+    margin-top: -2rem;
+    border-radius: 50%;
+    background-color: hsl(150, 100%, 66%);
+    display: grid;
+    place-items: center;
+}
+
+.dice:hover{
+    cursor: pointer;
+    box-shadow: 0 0 2rem hsl(150, 100%, 66%);
+}
+
+.dice:focus-visible{
+    outline: 0.2rem solid hsl(193, 38%, 86%);
+    outline-offset: 0.25rem;
+}
+
+@media (max-width: 30rem){
+    .container{
+        padding: 2.5rem 1.25rem 3.5rem;
+    }
+
+    p{
+        font-size: 1.5rem;
+    }
+}
